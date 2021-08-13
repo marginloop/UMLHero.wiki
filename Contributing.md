@@ -6,7 +6,7 @@
 ## Optional Development Dependencies
 
 1. install  development dependencies: `npm i -D eslint eslint-config-airbnb-base eslint-plugin-import eslint-config-prettier eslint-plugin-prettier nodemon prettier`
-2. run `npm run dev` to run the nodemon script
+2. run `npm run dev` to start the dev environment
 
 # Contributing
 
