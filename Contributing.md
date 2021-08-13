@@ -4,9 +4,9 @@
 2. install dependencies from the package-lock.json with `npm i`
 
 ## Optional Development Dependencies
-(optional) install  development dependencies:
-`npm i -D eslint eslint-config-airbnb-base eslint-plugin-import eslint-config-prettier eslint-plugin-prettier nodemon prettier`
 
+1. install  development dependencies: `npm i -D eslint eslint-config-airbnb-base eslint-plugin-import eslint-config-prettier eslint-plugin-prettier nodemon prettier`
+2. run `npm run dev` to run the nodemon script
 
 # Contributing
 
