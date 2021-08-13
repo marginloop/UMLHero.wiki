@@ -1,3 +1,15 @@
+# Environment Setup
+
+1. clone the project
+2. install dependencies from the package-lock.json with `npm i`
+
+## Optional Development Dependencies
+(optional) install  development dependencies:
+`npm i -D eslint eslint-config-airbnb-base eslint-plugin-import eslint-config-prettier eslint-plugin-prettier nodemon prettier`
+
+
+# Contributing
+
 Available project tasks are available in the Projects tab.
 
 To contribute to the project:
