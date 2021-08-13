@@ -1,7 +1,7 @@
 # Environment Setup
 
-1. clone the project
-2. install dependencies from the package-lock.json with `npm i`
+1. clone the project from the github repo
+2. install dependencies from the terminal of your IDE with `npm i`. 
 
 ## Optional Development Dependencies
 
