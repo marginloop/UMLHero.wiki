@@ -17,3 +17,7 @@ partials are the content that will be repeated on several pages
 ## pages
 
 pages are a view that is the compilation of partials, templates, and unique page content for a given web page.
+
+# data
+
+Data contains the JSON test data for projects. this may be replaced by a database in the future
