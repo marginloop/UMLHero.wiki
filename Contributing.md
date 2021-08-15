@@ -7,6 +7,7 @@
 
 1. install  development dependencies: `npm i -D eslint eslint-config-airbnb-base eslint-plugin-import eslint-config-prettier eslint-plugin-prettier nodemon prettier`
 2. run `npm run dev` to start the dev environment
+3. test the environment by navigating to `localhost:3000`
 
 # Contributing
 
